@@ -68,10 +68,13 @@ set of case materials for each case offered.
   script) before logs are committed.
 - **Large files.** Logs and packages can be large. Decide whether to use Git
   LFS for `logs/` and `*.tgz`, or set a size limit per run.
-- **Licensed content.** This repository is public. VSAC ValueSet expansions,
-  SNOMED CT and RxNorm content under UMLS terms, and some guideline documents
-  can't be committed. Decide whether case materials commit links and versions only,
-  or whether licensed material lives elsewhere.
+- **Licensed content.** This repository is public. Check each source's license
+  before committing it. US government works and openly licensed documents can
+  usually be committed with attribution; society and journal-published
+  guidelines usually can't without permission. VSAC ValueSet expansions and
+  SNOMED CT / RxNorm content under UMLS terms can't be committed. Record each
+  source's redistribution basis in the case materials, and commit links and
+  versions for anything that can't be redistributed.
 - **Evaluation form versioning.** The form will change between connectathons.
   Decide how its version is recorded in each completed form, so results from
   different versions aren't compared as if they were the same.
