@@ -77,11 +77,6 @@ set of case materials for each case offered.
   different versions aren't compared as if they were the same.
 - **Case selection.** Decide which cases are offered at each connectathon, who
   maintains each case's materials, and how sources and expected results are pinned.
-- **Run-id naming.** Confirm the `<date>-<framework>-<model>-<mode>` pattern,
-  and whether framework and model names come from a fixed list.
-- **Review process.** Decide who reviews submissions, whether reviewer ratings
-  come from the participant or an independent reviewer, and how disagreements
-  are recorded.
 - **Results summary.** Decide whether to generate a summary table across
   submissions from the Session details in each completed form, and where it
   lives.
